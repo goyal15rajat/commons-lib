@@ -9,9 +9,19 @@ A Python library providing common elements for service development, such as CORS
 ## Installation
 
 ```bash
-pip install .
+uv pip install .
 ```
 Or add to your `requirements.txt` if published to a package index.
+
+## Build
+
+To build the library (for publishing or distribution):
+
+```bash
+uv pip install --upgrade build
+uv -m build
+```
+This will generate distribution files in the `dist/` directory.
 
 ## Usage
 
